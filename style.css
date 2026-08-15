@@ -1,0 +1,306 @@
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --text: #1c1c1c;
+  --muted: #666666;
+  --line: #e8e8e8;
+  --content-width: 42rem;
+  --header-width: 48rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.16em;
+}
+
+a:hover {
+  text-decoration-thickness: 0.1em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 10;
+  padding: 0.4rem 0.65rem;
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.875rem;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.site-header {
+  padding: 1.65rem 1.5rem 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-inner {
+  display: flex;
+  max-width: var(--header-width);
+  margin: 0 auto;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.site-mark {
+  flex: 0 0 auto;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.4rem 1.15rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.site-nav a {
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.page,
+.site-footer {
+  width: calc(100% - 3rem);
+  max-width: var(--content-width);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.page {
+  min-height: calc(100vh - 12rem);
+}
+
+.home-page {
+  padding-top: 4.25rem;
+  padding-bottom: 6rem;
+}
+
+.intro {
+  margin-bottom: 4.75rem;
+}
+
+.intro h1,
+.page-title h1,
+.essay-header h1 {
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+
+.intro h1 {
+  font-size: clamp(2rem, 8vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.intro p {
+  max-width: 34rem;
+  margin: 1rem 0 0;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.essays h2 {
+  margin: 0 0 2rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.year-group h3 {
+  margin: 0 0 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.essay-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.essay-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.75rem 1.5rem;
+  align-items: baseline;
+}
+
+.essay-list li + li {
+  margin-top: 0.55rem;
+}
+
+.essay-list a {
+  line-height: 1.45;
+}
+
+.essay-list time,
+.essay-header time {
+  color: var(--muted);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.text-page,
+.essay-page {
+  padding-top: 4.75rem;
+  padding-bottom: 6rem;
+}
+
+.text-page,
+.essay-body {
+  max-width: 39rem;
+}
+
+.page-title,
+.essay-header {
+  margin-bottom: 3rem;
+}
+
+.page-title h1,
+.essay-header h1 {
+  font-size: clamp(2rem, 8vw, 2.5rem);
+  line-height: 1.16;
+}
+
+.essay-header time {
+  display: block;
+  margin-top: 0.85rem;
+}
+
+.text-page p,
+.essay-body p {
+  margin-top: 0;
+  margin-bottom: 1.45em;
+}
+
+.text-page p:last-child,
+.essay-body p:last-child {
+  margin-bottom: 0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 3.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8125rem;
+}
+
+.site-footer {
+  padding-top: 1.5rem;
+  padding-bottom: 2.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 40rem) {
+  body {
+    font-size: 1.0625rem;
+    line-height: 1.68;
+  }
+
+  .site-header {
+    padding: 1.25rem 1.25rem 0;
+  }
+
+  .header-inner {
+    display: block;
+  }
+
+  .site-nav {
+    justify-content: flex-start;
+    margin-top: 0.7rem;
+    gap: 0.4rem 1rem;
+  }
+
+  .page,
+  .site-footer {
+    width: calc(100% - 2.5rem);
+  }
+
+  .home-page {
+    padding-top: 3.25rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .intro {
+    margin-bottom: 3.75rem;
+  }
+
+  .essay-list li {
+    display: block;
+  }
+
+  .essay-list li + li {
+    margin-top: 1.1rem;
+  }
+
+  .essay-list time {
+    display: block;
+    margin-top: 0.2rem;
+  }
+
+  .text-page,
+  .essay-page {
+    padding-top: 3.5rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .page-title,
+  .essay-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .back-link {
+    margin-top: 2.75rem;
+  }
+}
